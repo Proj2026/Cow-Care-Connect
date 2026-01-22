@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EcoGuard – Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>EcoGuard</h1>
+  <p>Report Plastic Waste Near Cows</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="report.html">Report Waste</a>
+  <a href="awareness.html">Awareness</a>
+</nav>
+
+<div class="container">
+
+  <label>Message to Rescue Centre:</label>
+  <textarea id="msg"></textarea>
+
+  <label>Extra Information:</label>
+  <textarea id="extra"></textarea>
+
+  <div class="gps-box">
+    Latitude: <span id="lat">Fetching...</span><br>
+    Longitude: <span id="lon">Fetching...</span>
+  </div>
+
+  <button onclick="submitReport()">Submit Report</button>
+
+  <div class="points" id="points">Eco Points: 0</div>
+  <div class="message" id="message"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
